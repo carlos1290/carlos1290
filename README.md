@@ -11,6 +11,10 @@ Montevideo, Uruguay
 
 ![Lenguajes más usados por Carlos Gonzalez](./profile/top-langs.svg)
 
+## Actividad reciente
+
+![Repositorios propios recientemente actualizados](./profile/recent-repos.svg)
+
 ## Prácticas y proyectos
 
 - [**pokeapi-ejer-1y2**](https://github.com/carlos1290/pokeapi-ejer-1y2) — Ejercicios consumiendo la PokeAPI con JavaScript.
@@ -30,4 +34,4 @@ Montevideo, Uruguay
 
 ---
 
-<sub>Estadísticas generadas con [GitHub-Stats-Extended](https://github.com/stats-organization/github-stats-extended) y actualizadas diariamente con [GitHub Actions](https://github.com/stats-organization/github-readme-stats-action).</sub>
+<sub>Estadísticas generadas con [GitHub-Stats-Extended](https://github.com/stats-organization/github-stats-extended); tarjetas actualizadas periódicamente con [GitHub Actions](https://github.com/stats-organization/github-readme-stats-action).</sub>

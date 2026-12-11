@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  width="467"
+  height="283"
+  viewBox="0 0 467 283"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="titleId descId"
+>
+  <title id="titleId">Actividad reciente</title>
+  <desc id="descId">typescript-fundamentos, react-router-tienda, brawhalla-replays-viewer, portafolio</desc>
+  <style>
+    .card-bg {
+      fill: #FFFFFF;
+      stroke: #e4e2e2;
+      stroke-opacity: 0;
+    }
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #007A3D;
+    }
+    .repo {
+      font: 600 14px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #1F2328;
+    }
+    .meta {
+      font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #007A3D;
+    }
+    .desc {
+      font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #1F2328;
+    }
+    .dot {
+      fill: #007A3D;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .card-bg { fill: #0D1117; stroke: #e4e2e2; }
+      .header { fill: #00FF7F; }
+      .repo { fill: #C9D1D9; }
+      .meta { fill: #00FF7F; }
+      .desc { fill: #C9D1D9; }
+      .dot { fill: #00FF7F; }
+    }
+  </style>
+
+  <rect
+    class="card-bg"
+    x="0.5"
+    y="0.5"
+    rx="4.5"
+    height="99%"
+    width="466"
+  />
+
+  <g transform="translate(25, 35)">
+    <text class="header" x="0" y="0">Actividad reciente</text>
+  </g>
+
+  <g transform="translate(25, 55)">
+    
+      <g transform="translate(0, 0)">
+        <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
+        <text class="repo" x="15" y="10">typescript-fundamentos</text>
+        <text class="meta" x="15" y="25">TypeScript · hace 6 h</text>
+        <text class="desc" x="15" y="40">Ejercicios y ejemplos propios de TypeScript: tipos básicos, f…</text>
+      </g>
+
+      <g transform="translate(0, 52)">
+        <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
+        <text class="repo" x="15" y="10">react-router-tienda</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 6 h</text>
+        <text class="desc" x="15" y="40">Sin descripción</text>
+      </g>
+
+      <g transform="translate(0, 104)">
+        <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
+        <text class="repo" x="15" y="10">brawhalla-replays-viewer</text>
+        <text class="meta" x="15" y="25">Python · hace 10 días</text>
+        <text class="desc" x="15" y="40">Sin descripción</text>
+      </g>
+
+      <g transform="translate(0, 156)">
+        <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
+        <text class="repo" x="15" y="10">portafolio</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 19 días</text>
+        <text class="desc" x="15" y="40">Portafolio web &#x27;Iceberg&#x27; de Carlos Gonzalez: desarrollador we…</text>
+      </g>
+  </g>
+</svg>
