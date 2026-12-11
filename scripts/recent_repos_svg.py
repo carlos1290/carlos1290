@@ -99,6 +99,7 @@ def fetch_repositories(username: str) -> list[dict[str, Any]]:
         if isinstance(repo, dict)
         and repo.get("fork") is False
         and repo.get("archived") is False
+        and repo.get("private") is False
         and repo.get("name") != username
     ]
     repos.sort(key=lambda repo: repo.get("pushed_at") or "", reverse=True)
