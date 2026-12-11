@@ -7,9 +7,9 @@ Montevideo, Uruguay
 
 ## Estadísticas
 
-![Estadísticas de GitHub de Carlos Gonzalez](https://github-stats-extended.vercel.app/api?username=carlos1290&show_icons=true&hide_border=true&locale=es&custom_title=Estad%C3%ADsticas%20de%20Carlos&rank_icon=github&hide=contribs&bg_color_light=FFFFFF&title_color_light=007A3D&text_color_light=1F2328&icon_color_light=007A3D&ring_color_light=007A3D&bg_color_dark=0D1117&title_color_dark=00FF7F&text_color_dark=C9D1D9&icon_color_dark=00FF7F&ring_color_dark=00FF7F)
+![Estadísticas de GitHub de Carlos Gonzalez](./profile/stats.svg)
 
-![Lenguajes más usados por Carlos Gonzalez](https://github-stats-extended.vercel.app/api/top-langs/?username=carlos1290&layout=compact&hide_border=true&locale=es&langs_count=8&bg_color_light=FFFFFF&title_color_light=007A3D&text_color_light=1F2328&bg_color_dark=0D1117&title_color_dark=00FF7F&text_color_dark=C9D1D9)
+![Lenguajes más usados por Carlos Gonzalez](./profile/top-langs.svg)
 
 ## Prácticas y proyectos
 
@@ -30,4 +30,4 @@ Montevideo, Uruguay
 
 ---
 
-<sub>Estadísticas por [GitHub-Stats-Extended](https://github.com/stats-organization/github-stats-extended).</sub>
+<sub>Estadísticas generadas con [GitHub-Stats-Extended](https://github.com/stats-organization/github-stats-extended) y actualizadas diariamente con [GitHub Actions](https://github.com/stats-organization/github-readme-stats-action).</sub>
