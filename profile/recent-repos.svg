@@ -64,28 +64,28 @@
       <g transform="translate(0, 0)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">typescript-fundamentos</text>
-        <text class="meta" x="15" y="25">TypeScript · hace 6 h</text>
+        <text class="meta" x="15" y="25">TypeScript · hace 23 h</text>
         <text class="desc" x="15" y="40">Ejercicios y ejemplos propios de TypeScript: tipos básicos, f…</text>
       </g>
 
       <g transform="translate(0, 52)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">react-router-tienda</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 6 h</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 23 h</text>
         <text class="desc" x="15" y="40">Sin descripción</text>
       </g>
 
       <g transform="translate(0, 104)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">brawhalla-replays-viewer</text>
-        <text class="meta" x="15" y="25">Python · hace 10 días</text>
+        <text class="meta" x="15" y="25">Python · hace 11 días</text>
         <text class="desc" x="15" y="40">Sin descripción</text>
       </g>
 
       <g transform="translate(0, 156)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">portafolio</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 19 días</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 20 días</text>
         <text class="desc" x="15" y="40">Portafolio web &#x27;Iceberg&#x27; de Carlos Gonzalez: desarrollador we…</text>
       </g>
   </g>
