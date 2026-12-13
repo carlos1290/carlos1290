@@ -64,21 +64,21 @@
       <g transform="translate(0, 0)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">typescript-fundamentos</text>
-        <text class="meta" x="15" y="25">TypeScript · hace 1 día</text>
+        <text class="meta" x="15" y="25">TypeScript · hace 2 días</text>
         <text class="desc" x="15" y="40">Ejercicios y ejemplos propios de TypeScript: tipos básicos, f…</text>
       </g>
 
       <g transform="translate(0, 52)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">react-router-tienda</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 1 día</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 2 días</text>
         <text class="desc" x="15" y="40">Sin descripción</text>
       </g>
 
       <g transform="translate(0, 104)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">brawhalla-replays-viewer</text>
-        <text class="meta" x="15" y="25">Python · hace 11 días</text>
+        <text class="meta" x="15" y="25">Python · hace 12 días</text>
         <text class="desc" x="15" y="40">Sin descripción</text>
       </g>
 
