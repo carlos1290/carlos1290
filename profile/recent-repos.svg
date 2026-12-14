@@ -9,7 +9,7 @@
   aria-labelledby="titleId descId"
 >
   <title id="titleId">Actividad reciente</title>
-  <desc id="descId">typescript-fundamentos, react-router-tienda, brawhalla-replays-viewer, portafolio</desc>
+  <desc id="descId">universal-direcciones, typescript-fundamentos, react-router-tienda, brawhalla-replays-viewer</desc>
   <style>
     .card-bg {
       fill: #FFFFFF;
@@ -63,30 +63,30 @@
     
       <g transform="translate(0, 0)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
+        <text class="repo" x="15" y="10">universal-direcciones</text>
+        <text class="meta" x="15" y="25">HTML · hace 3 min</text>
+        <text class="desc" x="15" y="40">Copia estatica de universal.org.uy/direcciones - Iglesia Univ…</text>
+      </g>
+
+      <g transform="translate(0, 52)">
+        <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">typescript-fundamentos</text>
         <text class="meta" x="15" y="25">TypeScript · hace 2 días</text>
         <text class="desc" x="15" y="40">Ejercicios y ejemplos propios de TypeScript: tipos básicos, f…</text>
       </g>
 
-      <g transform="translate(0, 52)">
+      <g transform="translate(0, 104)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">react-router-tienda</text>
         <text class="meta" x="15" y="25">JavaScript · hace 2 días</text>
         <text class="desc" x="15" y="40">Sin descripción</text>
       </g>
 
-      <g transform="translate(0, 104)">
+      <g transform="translate(0, 156)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">brawhalla-replays-viewer</text>
         <text class="meta" x="15" y="25">Python · hace 12 días</text>
         <text class="desc" x="15" y="40">Sin descripción</text>
-      </g>
-
-      <g transform="translate(0, 156)">
-        <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
-        <text class="repo" x="15" y="10">portafolio</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 21 días</text>
-        <text class="desc" x="15" y="40">Portafolio web &#x27;Iceberg&#x27; de Carlos Gonzalez: desarrollador we…</text>
       </g>
   </g>
 </svg>
