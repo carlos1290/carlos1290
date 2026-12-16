@@ -64,21 +64,21 @@
       <g transform="translate(0, 0)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">react-router-tienda</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 13 h</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 19 h</text>
         <text class="desc" x="15" y="40">Tienda SPA en React + Vite con React Router: catalogo, detall…</text>
       </g>
 
       <g transform="translate(0, 52)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">portafolio</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 13 h</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 19 h</text>
         <text class="desc" x="15" y="40">Portafolio web &#x27;Iceberg&#x27; de Carlos Gonzalez: desarrollador we…</text>
       </g>
 
       <g transform="translate(0, 104)">
         <rect class="dot" x="0" y="4" width="5" height="5" rx="1.5" />
         <text class="repo" x="15" y="10">universal-direcciones</text>
-        <text class="meta" x="15" y="25">JavaScript · hace 13 h</text>
+        <text class="meta" x="15" y="25">JavaScript · hace 19 h</text>
         <text class="desc" x="15" y="40">Mapa interactivo de iglesias en Uruguay: Leaflet/OSM, busqued…</text>
       </g>
 
