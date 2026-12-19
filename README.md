@@ -3,7 +3,7 @@
 **Estudiante de Ingeniería en Computación · Desarrollador Web Jr. / QA**  
 Montevideo, Uruguay
 
-[Portfolio](https://carlos1290.github.io/portafolio/) · [Contacto](https://carlos1290.github.io/portafolio/#contacto)
+[Portafolio](https://carlos1290.github.io/portafolio/) · [Contacto](https://carlos1290.github.io/portafolio/#contacto)
 
 ## Estadísticas
 
@@ -20,6 +20,7 @@ Montevideo, Uruguay
 - [**react-router-tienda**](https://github.com/carlos1290/react-router-tienda) — Tienda SPA en React + Vite con React Router: catálogo, detalle y filtros en la URL. [Demo](https://carlos1290.github.io/react-router-tienda/)
 - [**universal-direcciones**](https://github.com/carlos1290/universal-direcciones) — Mapa interactivo de iglesias en Uruguay (Leaflet/OSM, rutas OSRM, datos geocodificados en Python), réplica técnica con fines educativos. [Demo](https://carlos1290.github.io/universal-direcciones/)
 - [**typescript-fundamentos**](https://github.com/carlos1290/typescript-fundamentos) — Ejercicios propios de TypeScript: tipos, interfaces, generics, unions y `never`.
+- [**geo-check-uy**](https://github.com/carlos1290/geo-check-uy) — CLI en Python para validar datos geográficos de Uruguay (JSON, CSV y GeoJSON), publicada en [PyPI](https://pypi.org/project/geo-check-uy/).
 - [**RELOJ_JS**](https://github.com/carlos1290/RELOJ_JS) — Reloj, alarmas, cronómetro y temporizador en JavaScript vanilla, sin dependencias. [Demo](https://carlos1290.github.io/RELOJ_JS/)
 - [**portafolio**](https://github.com/carlos1290/portafolio) — Este sitio: portfolio inmersivo «Iceberg» en React + Vite, con i18n ES/EN y gate de Lighthouse CI.
 
