@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Estad&#237;sticas de Carlos, Rank: C+</title>
-        <desc id="descId">Estrellas totales: 0, Commits totales  (El a&#241;o pasado) : 152, PRs totales: 9, Issues totales: 20</desc>
+        <desc id="descId">Estrellas totales: 0, Commits totales  (El a&#241;o pasado) : 152, PRs totales: 9, Issues totales: 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 214.65361439911328;
+        stroke-dashoffset: 211.7408575357139;
       }
     }
   
@@ -135,7 +135,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 214.65361439911328;
+        stroke-dashoffset: 211.7408575357139;
       }
     }
   
@@ -276,7 +276,7 @@
         x="274.01"
         y="12.5"
         data-testid="issues"
-      >20</text>
+      >30</text>
     </g>
   </g>
     </svg>
